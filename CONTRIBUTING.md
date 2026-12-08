@@ -33,5 +33,7 @@ comparable. Propose new items for a future `probeset_v2.yaml`. Criteria:
 
 ## Results are generated, never edited
 
-Everything under `data/` and `docs/` is produced by `python -m judgewatch`.
-Don't hand-edit those files in a PR; fix the generator instead.
+Everything under `data/` and `docs/` is produced by `python -m judgewatch`,
+except `docs/social-card.png` and some head tags in `docs/index.html` that were
+added or changed by hand (see the README). Don't hand-edit the generated files
+in a PR; fix the generator instead.
