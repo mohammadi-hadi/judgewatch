@@ -334,7 +334,8 @@ def render(payload):
   </ul>
   <footer>
     <a href="{REPO_URL}">Source &amp; methodology</a> &middot;
-    <a href="data.json">Data (JSON)</a> &middot; MIT licensed
+    <a href="data.json">Data (JSON)</a> &middot; MIT licensed &middot;
+    made by <a href="https://mohammadi.cv">Hadi Mohammadi</a>
   </footer>
 </main>
 </body>
